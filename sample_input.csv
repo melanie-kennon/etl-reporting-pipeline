@@ -1,0 +1,33 @@
+Product,Category,Quantity,Unit Price,Sale Date,Customer
+Notebook,office,3,4.99,2026-09-05,Smith
+Notebook,Office,3,4.99,2026-09-05,Smith
+Mug, kitchen,2,7.50,09/12/2026,Jones
+Mug,Kitchen,2,7.50,2026-09-12,Jones
+Pen Pack,Office,5,3.25,2026-09-18,Lee
+Desk Lamp,Electronics,1,24.99,2026-10-02,Smith
+,Office,2,5.00,2026-10-03,Patel
+Water Bottle,Kitchen,4,9.99,10/07/2026,Lee
+Water Bottle,Kitchen,4,9.99,2026-10-07,Lee
+USB Cable,Electronics,6,4.99,2026-10-11,Jones
+Notebook,office,2,,2026-10-15,Patel
+Desk Organiser,Home,1,12.50,2026-10-20,Smith
+Mug,Kitchen,3,7.50,2026-11-01,Lee
+Pen Pack,Office,10,3.25,11/05/2026,Jones
+USB Cable,Electronics,3,4.99,2026-11-09,Patel
+Water Bottle,Kitchen,2,9.99,2026-11-14,Smith
+Desk Lamp,Electronics,2,24.99,2026-11-18,Lee
+Notebook,Office,4,4.99,2026-11-22,Jones
+Mug,Kitchen,1,7.50,2026-12-01,Patel
+Pen Pack,office,8,3.25,12/03/2026,Smith
+USB Cable,Electronics,5,4.99,2026-12-05,Lee
+Desk Organiser,Home,2,12.50,2026-12-06,Jones
+,,,,,
+Notebook,Office,1,4.99,2026-09-28,Lee
+Mug,Kitchen,2,7.50,2026-10-25,Smith
+Water Bottle,Kitchen,1,9.99,2026-11-30,Patel
+Desk Lamp,Electronics,1,24.99,2026-12-04,Jones
+Pen Pack,Office,4,3.25,2026-12-06,Lee
+USB Cable,electronics,2,4.99,2026-09-30,Smith
+Desk Organiser,Home,1,12.50,2026-10-28,Patel
+Notebook,Office,6,4.99,2026-11-15,Lee
+Mug,kitchen,4,7.50,2026-12-02,Smith
